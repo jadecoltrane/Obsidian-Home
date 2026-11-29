@@ -2,6 +2,7 @@
 
 - `mobile/`、`desktop/`、`themes/`：真实界面原图与主题素材。
 - `showcase/`：README 使用的展示图、技术机制示意及原有独立素材。
+- [小红书发图](xiaohongshu/README.md) · 竖版图稿、实机动图与逐图说明。
 - `additional/`：保留的原始素材。
 
 封面 `cover-editorial.svg` 使用已有桌面与手机首页构成视觉展示，未重绘界面。技术示意图以职责、检索原理与数据治理为重点，不含私人记忆内容。
