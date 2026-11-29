@@ -1,6 +1,8 @@
 # 一页日常 · 小红书发图
 
-[下载发布包](publish/xhs-publish-kit.zip) · 4 张 PNG、5 组实况照片和 5 段完整 MP4，含 iPhone 导入说明。
+[下载发布包](publish/xhs-publish-kit.zip) · 4 张 PNG、5 段完整 MP4 和 5 组 Mac「照片」可导入的实况配对文件。
+
+只用 iPhone 时，在「实况切片」里选中相册中的 03–07 视频，生成实况并存回相册。06 可用 [约 14.6 秒的手机短版](publish/06-knowledge-exploration-iphone.mp4)，保留四项演示，适合设为 15 秒一段。完整步骤见包内《使用说明》。
 
 首发共 **9 张**，按文件编号从 01 排到 09。先看首页长什么样，再看怎么用，最后用主题配色收尾。
 
