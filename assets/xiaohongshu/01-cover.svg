@@ -8,7 +8,7 @@
 </defs>
 <rect width="1080" height="1440" fill="#F9F5F2"/>
 <text x="68" y="78" font-family="Arial,sans-serif" font-size="23" letter-spacing="5" fill="#907C78">OBSIDIAN HOME</text>
-<text x="916" y="78" font-family="'Noto Serif CJK SC','Songti SC','STSong','SimSun',serif" font-size="34" font-weight="600" fill="#6D5552" text-anchor="end">一页日常</text>
+<text x="950" y="78" font-family="'Noto Serif CJK SC','Songti SC','STSong','SimSun',serif" font-size="34" font-weight="600" fill="#6D5552" text-anchor="end">一页日常</text>
 <g transform="translate(958 37) scale(.68)" fill="none" stroke="#AC7F7B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M31 69 Q25 47 35 23 M30 48 Q9 44 3 26 Q24 25 31 48 M31 59 Q53 58 63 36 Q40 41 31 59 M21 68 Q15 68 11 65"/><path d="M35 23 C13 21 16 2 28 5 Q37 6 39 16 C47 1 59 6 53 18 Q48 27 39 22 C47 39 30 40 35 23Z"/></g>
 <path d="M68 110H1012" stroke="#D9C9C5" stroke-width="1.5"/>
 <text x="65" y="208" font-family="'Noto Serif CJK SC','Songti SC','STSong','SimSun',serif" font-size="78" font-weight="600" fill="#332D2B">把自己的生活</text>
