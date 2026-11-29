@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title description" lang="zh-CN">
 <title id="title">让笔记慢慢长成知识</title>
-<desc id="description">首页「最新」标签展开后显示按时间排列的笔记，Obsidian 的关系图谱显示双链连接。下方是笔记搜索、分类和概念入口的实机界面。</desc>
+<desc id="description">首页的「最新」「最近」「今日」三个入口都能点开，图中以「最新」为例。右侧是 Obsidian 的关系图谱，下方是笔记搜索、分类和概念入口。</desc>
 <defs>
   <clipPath id="latest"><rect x="64" y="368" width="456" height="620" rx="14"/></clipPath>
   <clipPath id="graph"><rect x="560" y="368" width="456" height="620" rx="14"/></clipPath>
@@ -21,11 +21,11 @@
 <text x="62" y="177" font-family="'Noto Serif CJK SC','Songti SC','STSong','SimSun',serif" font-size="61" font-weight="600" fill="#332E2D">让笔记慢慢长成知识</text>
 
 <g font-family="'Noto Serif CJK SC','Songti SC','STSong','SimSun',serif" font-size="31" font-weight="600" fill="#332E2D">
-  <text x="64" y="313">展开最新笔记</text>
+  <text x="64" y="313">最新、最近、今日</text>
   <text x="560" y="313">关系图谱</text>
 </g>
 <g font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="23" fill="#79696A">
-  <text x="64" y="349">点首页「最新」，看近期新增的笔记。</text>
+  <text x="64" y="349">三个都能点开，图中以「最新」为例。</text>
   <text x="560" y="349">从 Obsidian 命令面板打开「关系图谱」。</text>
 </g>
 <g fill="#FFFFFF" stroke="#E4D7D4" stroke-width="1.5">
