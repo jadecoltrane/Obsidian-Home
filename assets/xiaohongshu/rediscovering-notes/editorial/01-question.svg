@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">写了那么多笔记，后来真的看过吗？</title><desc id="desc">我曾经很认真地给笔记分类、加链接。写完的那一刻，觉得自己又留下了一点东西。可是过一段时间，除了偶尔搜索，我几乎不会再打开它们。 后来我开始想：如果一条想法只有在我主动想起来的时候才能被找到，那些已经忘了的笔记，算不算还在我的生活里？</desc>
+<style>
+  .title{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:67px;font-weight:700;fill:#211e1d}
+  .body{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:43px;fill:#292625}
+  .meta,.caption{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#7d7772}
+  .meta{font-size:24px;letter-spacing:2px}.caption{font-size:23px}
+</style>
+<rect width="1080" height="1440" fill="#fdfcfb"/>
+<circle cx="91" cy="87" r="7" fill="#cb5b66"/><text x="117" y="96" class="meta">一页日常 · 笔记重新出现的方式</text>
+<line x1="88" y1="132" x2="992" y2="132" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="215" class="title">写了那么多笔记，后来真的看过吗</text>
+<text x="88" y="299" class="title">？</text>
+<text x="88" y="503" class="body">我曾经很认真地给笔记分类、加链接。写完</text>
+<text x="88" y="581" class="body">的那一刻，觉得自己又留下了一点东西。可</text>
+<text x="88" y="659" class="body">是过一段时间，除了偶尔搜索，我几乎不会</text>
+<text x="88" y="737" class="body">再打开它们。</text>
+<text x="88" y="881" class="body">后来我开始想：如果一条想法只有在我主动</text>
+<text x="88" y="959" class="body">想起来的时候才能被找到，那些已经忘了的</text>
+<text x="88" y="1037" class="body">笔记，算不算还在我的生活里？</text>
+<line x1="88" y1="1331" x2="992" y2="1331" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="1380" class="meta">一页日常</text><text x="956" y="1380" class="meta" text-anchor="end">01 / 12</text>
+</svg>

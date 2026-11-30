@@ -22,8 +22,19 @@
 
 [正文](assets/xiaohongshu/rediscovering-notes/post.md)
 
-1. [封面](assets/xiaohongshu/rediscovering-notes/01-cover.png)
-2. [笔记列表与关系图谱](assets/xiaohongshu/rediscovering-notes/02-note-library.png)
-3. [随机重逢与今日抽卡](assets/xiaohongshu/rediscovering-notes/03-rediscover-and-quiz.png) · [实机动图](assets/xiaohongshu/rediscovering-notes/03-rediscover-and-quiz.gif)
-4. [旧知识，新的联系](assets/xiaohongshu/rediscovering-notes/04-new-connections.png)
-5. [除了收藏，知识还能怎么使用？](assets/xiaohongshu/rediscovering-notes/05-question.png)
+文字版图文（12 张）
+
+1. [写了那么多笔记，后来真的看过吗？](assets/xiaohongshu/rediscovering-notes/editorial/01-question.svg)
+2. [搜索找不到已经忘记的东西](assets/xiaohongshu/rediscovering-notes/editorial/02-search.svg)
+3. [先把东西放对地方](assets/xiaohongshu/rediscovering-notes/editorial/03-structure.svg)
+4. [不是聊过的一切，都值得收藏](assets/xiaohongshu/rediscovering-notes/editorial/04-selection.svg)
+5. [让想法之间有路可走](assets/xiaohongshu/rediscovering-notes/editorial/05-links.svg)
+6. [旧想法也可以被修正](assets/xiaohongshu/rediscovering-notes/editorial/06-correction.svg)
+7. [文件属于我，历史也留下来](assets/xiaohongshu/rediscovering-notes/editorial/07-history.svg)
+8. [Home 是我每天会打开的那一页](assets/xiaohongshu/rediscovering-notes/editorial/08-home.svg)
+9. [计划和发生过的事，要分清](assets/xiaohongshu/rediscovering-notes/editorial/09-facts.svg)
+10. [给旧笔记四种重新出现的方式](assets/xiaohongshu/rediscovering-notes/editorial/10-explore.svg)
+11. [把知识用在今天，才算真的碰见](assets/xiaohongshu/rediscovering-notes/editorial/11-practice.svg)
+12. [我想让笔记继续参与生活](assets/xiaohongshu/rediscovering-notes/editorial/12-closing.svg)
+
+[知识探索实机动图](assets/xiaohongshu/rediscovering-notes/03-rediscover-and-quiz.gif)

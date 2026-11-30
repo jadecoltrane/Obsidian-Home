@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">文件属于我，历史也留下来</title><desc id="desc">Memory 用普通 Markdown 保存内容，Git 记录修改历史。我可以在 Obsidian 里读，也能用别的工具打开；一篇笔记改过很多次，旧版本仍有迹可循。 我想要的不是一个永远整理完毕的档案馆，而是一套可以长大、可以改错、过些日子还看得懂的个人知识库。</desc>
+<style>
+  .title{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:67px;font-weight:700;fill:#211e1d}
+  .body{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:43px;fill:#292625}
+  .meta,.caption{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#7d7772}
+  .meta{font-size:24px;letter-spacing:2px}.caption{font-size:23px}
+</style>
+<rect width="1080" height="1440" fill="#fdfcfb"/>
+<circle cx="91" cy="87" r="7" fill="#cb5b66"/><text x="117" y="96" class="meta">一页日常 · 笔记重新出现的方式</text>
+<line x1="88" y1="132" x2="992" y2="132" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="215" class="title">文件属于我，历史也留下来</text>
+<text x="88" y="419" class="body">Memory 用普通 Markdown 保存内容，Git</text>
+<text x="88" y="497" class="body">记录修改历史。我可以在 Obsidian 里读，</text>
+<text x="88" y="575" class="body">也能用别的工具打开；一篇笔记改过很多次</text>
+<text x="88" y="653" class="body">，旧版本仍有迹可循。</text>
+<text x="88" y="797" class="body">我想要的不是一个永远整理完毕的档案馆，</text>
+<text x="88" y="875" class="body">而是一套可以长大、可以改错、过些日子还</text>
+<text x="88" y="953" class="body">看得懂的个人知识库。</text>
+<line x1="88" y1="1331" x2="992" y2="1331" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="1380" class="meta">一页日常</text><text x="956" y="1380" class="meta" text-anchor="end">07 / 12</text>
+</svg>

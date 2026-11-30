@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">计划和发生过的事，要分清</title><desc id="desc">Home 里的今日计划，只放今天确实安排的事。勾选完成，才写进当天的记录；这一周想继续做的事，也不会因为列在计划上就被算作已经发生。 这听起来很细，但对我很重要。回头看生活时，我希望看到的是自己真的做过什么，而不是一页写得很漂亮、却与现实对不上的待办。</desc>
+<style>
+  .title{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:67px;font-weight:700;fill:#211e1d}
+  .body{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:43px;fill:#292625}
+  .meta,.caption{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#7d7772}
+  .meta{font-size:24px;letter-spacing:2px}.caption{font-size:23px}
+</style>
+<rect width="1080" height="1440" fill="#fdfcfb"/>
+<circle cx="91" cy="87" r="7" fill="#cb5b66"/><text x="117" y="96" class="meta">一页日常 · 笔记重新出现的方式</text>
+<line x1="88" y1="132" x2="992" y2="132" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="215" class="title">计划和发生过的事，要分清</text>
+<text x="88" y="419" class="body">Home 里的今日计划，只放今天确实安排的</text>
+<text x="88" y="497" class="body">事。勾选完成，才写进当天的记录；这一周</text>
+<text x="88" y="575" class="body">想继续做的事，也不会因为列在计划上就被</text>
+<text x="88" y="653" class="body">算作已经发生。</text>
+<text x="88" y="797" class="body">这听起来很细，但对我很重要。回头看生活</text>
+<text x="88" y="875" class="body">时，我希望看到的是自己真的做过什么，而</text>
+<text x="88" y="953" class="body">不是一页写得很漂亮、却与现实对不上的待</text>
+<text x="88" y="1031" class="body">办。</text>
+<line x1="88" y1="1331" x2="992" y2="1331" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="1380" class="meta">一页日常</text><text x="956" y="1380" class="meta" text-anchor="end">09 / 12</text>
+</svg>

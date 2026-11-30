@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">不是聊过的一切，都值得收藏</title><desc id="desc">我会明确说「记下来」的内容，可以进入笔记库。AI 发现一段话可能有长期价值时，先问我一次；普通闲聊、转瞬即逝的小事就让它过去。 关于我本人的稳定信息可以更新画像；一条新想法则要说清它究竟在主张什么。这样笔记库装的是我愿意带走的东西，而不是聊天记录的堆积。</desc>
+<style>
+  .title{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:67px;font-weight:700;fill:#211e1d}
+  .body{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:43px;fill:#292625}
+  .meta,.caption{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#7d7772}
+  .meta{font-size:24px;letter-spacing:2px}.caption{font-size:23px}
+</style>
+<rect width="1080" height="1440" fill="#fdfcfb"/>
+<circle cx="91" cy="87" r="7" fill="#cb5b66"/><text x="117" y="96" class="meta">一页日常 · 笔记重新出现的方式</text>
+<line x1="88" y1="132" x2="992" y2="132" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="215" class="title">不是聊过的一切，都值得收藏</text>
+<text x="88" y="419" class="body">我会明确说「记下来」的内容，可以进入笔</text>
+<text x="88" y="497" class="body">记库。AI 发现一段话可能有长期价值时，</text>
+<text x="88" y="575" class="body">先问我一次；普通闲聊、转瞬即逝的小事就</text>
+<text x="88" y="653" class="body">让它过去。</text>
+<text x="88" y="797" class="body">关于我本人的稳定信息可以更新画像；一条</text>
+<text x="88" y="875" class="body">新想法则要说清它究竟在主张什么。这样笔</text>
+<text x="88" y="953" class="body">记库装的是我愿意带走的东西，而不是聊天</text>
+<text x="88" y="1031" class="body">记录的堆积。</text>
+<line x1="88" y1="1331" x2="992" y2="1331" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="1380" class="meta">一页日常</text><text x="956" y="1380" class="meta" text-anchor="end">04 / 12</text>
+</svg>

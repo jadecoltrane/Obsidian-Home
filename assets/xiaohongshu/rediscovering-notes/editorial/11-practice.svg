@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">把知识用在今天，才算真的碰见</title><desc id="desc">演示里，一篇笔记写散步时怎样收集颜色，另一篇写怎样把灵感变成小实验。放在一起，就有了一个当天能做的动作：从照片里选三种颜色，试着做一张配色卡。 这不一定是多大的成果。但以前分别存起来的两件事，终于在今天接上了。对我来说，这比再增加一条收藏更有意思。</desc>
+<style>
+  .title{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:67px;font-weight:700;fill:#211e1d}
+  .body{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:43px;fill:#292625}
+  .meta,.caption{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#7d7772}
+  .meta{font-size:24px;letter-spacing:2px}.caption{font-size:23px}
+</style>
+<rect width="1080" height="1440" fill="#fdfcfb"/>
+<circle cx="91" cy="87" r="7" fill="#cb5b66"/><text x="117" y="96" class="meta">一页日常 · 笔记重新出现的方式</text>
+<line x1="88" y1="132" x2="992" y2="132" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="215" class="title">把知识用在今天，才算真的碰见</text>
+<text x="88" y="419" class="body">演示里，一篇笔记写散步时怎样收集颜色，</text>
+<text x="88" y="497" class="body">另一篇写怎样把灵感变成小实验。放在一起</text>
+<text x="88" y="575" class="body">，就有了一个当天能做的动作：从照片里选</text>
+<text x="88" y="653" class="body">三种颜色，试着做一张配色卡。</text>
+<text x="88" y="797" class="body">这不一定是多大的成果。但以前分别存起来</text>
+<text x="88" y="875" class="body">的两件事，终于在今天接上了。对我来说，</text>
+<text x="88" y="953" class="body">这比再增加一条收藏更有意思。</text>
+<line x1="88" y1="1331" x2="992" y2="1331" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="1380" class="meta">一页日常</text><text x="956" y="1380" class="meta" text-anchor="end">11 / 12</text>
+</svg>

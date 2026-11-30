@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">搜索找不到已经忘记的东西</title><desc id="desc">搜索适合解决「我知道自己写过，只是一时找不到」的问题。但更多时候，我连问题都不记得了，自然也想不起来该搜什么。 我希望旧笔记能偶尔自己出现。看到一句几个月前写下的话，也许会发现现在的自己已经换了一种理解。</desc>
+<style>
+  .title{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:67px;font-weight:700;fill:#211e1d}
+  .body{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:43px;fill:#292625}
+  .meta,.caption{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#7d7772}
+  .meta{font-size:24px;letter-spacing:2px}.caption{font-size:23px}
+</style>
+<rect width="1080" height="1440" fill="#fdfcfb"/>
+<circle cx="91" cy="87" r="7" fill="#cb5b66"/><text x="117" y="96" class="meta">一页日常 · 笔记重新出现的方式</text>
+<line x1="88" y1="132" x2="992" y2="132" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="215" class="title">搜索找不到已经忘记的东西</text>
+<text x="88" y="419" class="body">搜索适合解决「我知道自己写过，只是一时</text>
+<text x="88" y="497" class="body">找不到」的问题。但更多时候，我连问题都</text>
+<text x="88" y="575" class="body">不记得了，自然也想不起来该搜什么。</text>
+<text x="88" y="719" class="body">我希望旧笔记能偶尔自己出现。看到一句几</text>
+<text x="88" y="797" class="body">个月前写下的话，也许会发现现在的自己已</text>
+<text x="88" y="875" class="body">经换了一种理解。</text>
+<line x1="88" y1="1331" x2="992" y2="1331" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="1380" class="meta">一页日常</text><text x="956" y="1380" class="meta" text-anchor="end">02 / 12</text>
+</svg>

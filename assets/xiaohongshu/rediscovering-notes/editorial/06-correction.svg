@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">旧想法也可以被修正</title><desc id="desc">我不想让记忆库把过去某一刻的判断，变成此后都必须认同的结论。事实、推测和自己的观点，会尽量写清来源与确定程度。 遇到外部知识，能找到原始资料就回头核对；发现事实写错了就改。自己的原话和后来改变主意的过程也值得留下。这样重新翻开笔记时，我还能知道自己当时为什么那么想。</desc>
+<style>
+  .title{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:67px;font-weight:700;fill:#211e1d}
+  .body{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:43px;fill:#292625}
+  .meta,.caption{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#7d7772}
+  .meta{font-size:24px;letter-spacing:2px}.caption{font-size:23px}
+</style>
+<rect width="1080" height="1440" fill="#fdfcfb"/>
+<circle cx="91" cy="87" r="7" fill="#cb5b66"/><text x="117" y="96" class="meta">一页日常 · 笔记重新出现的方式</text>
+<line x1="88" y1="132" x2="992" y2="132" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="215" class="title">旧想法也可以被修正</text>
+<text x="88" y="419" class="body">我不想让记忆库把过去某一刻的判断，变成</text>
+<text x="88" y="497" class="body">此后都必须认同的结论。事实、推测和自己</text>
+<text x="88" y="575" class="body">的观点，会尽量写清来源与确定程度。</text>
+<text x="88" y="719" class="body">遇到外部知识，能找到原始资料就回头核对</text>
+<text x="88" y="797" class="body">；发现事实写错了就改。自己的原话和后来</text>
+<text x="88" y="875" class="body">改变主意的过程也值得留下。这样重新翻开</text>
+<text x="88" y="953" class="body">笔记时，我还能知道自己当时为什么那么想</text>
+<text x="88" y="1031" class="body">。</text>
+<line x1="88" y1="1331" x2="992" y2="1331" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="1380" class="meta">一页日常</text><text x="956" y="1380" class="meta" text-anchor="end">06 / 12</text>
+</svg>

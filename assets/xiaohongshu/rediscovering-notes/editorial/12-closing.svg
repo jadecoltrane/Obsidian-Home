@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">我想让笔记继续参与生活</title><desc id="desc">Memory 留住原文、来源、联系和变化；一页日常给它们一个重新出现的位置。有时是一道让我改变答案的问题，有时是一篇想读完的短文，有时只是一件可以马上试试的小事。 你最近一次重新用到以前写的笔记，是什么时候？</desc>
+<style>
+  .title{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:67px;font-weight:700;fill:#211e1d}
+  .body{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:43px;fill:#292625}
+  .meta,.caption{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#7d7772}
+  .meta{font-size:24px;letter-spacing:2px}.caption{font-size:23px}
+</style>
+<rect width="1080" height="1440" fill="#fdfcfb"/>
+<circle cx="91" cy="87" r="7" fill="#cb5b66"/><text x="117" y="96" class="meta">一页日常 · 笔记重新出现的方式</text>
+<line x1="88" y1="132" x2="992" y2="132" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="215" class="title">我想让笔记继续参与生活</text>
+<text x="88" y="419" class="body">Memory 留住原文、来源、联系和变化；一</text>
+<text x="88" y="497" class="body">页日常给它们一个重新出现的位置。有时是</text>
+<text x="88" y="575" class="body">一道让我改变答案的问题，有时是一篇想读</text>
+<text x="88" y="653" class="body">完的短文，有时只是一件可以马上试试的小</text>
+<text x="88" y="731" class="body">事。</text>
+<text x="88" y="875" class="body">你最近一次重新用到以前写的笔记，是什么</text>
+<text x="88" y="953" class="body">时候？</text>
+<line x1="88" y1="1331" x2="992" y2="1331" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="1380" class="meta">一页日常</text><text x="956" y="1380" class="meta" text-anchor="end">12 / 12</text>
+</svg>

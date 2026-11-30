@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">先把东西放对地方</title><desc id="desc">我把长期内容放在 Memory 里。Notes 收想法、文章和可复用的方法；Profile 留下关于我目前仍成立的事实与偏好；Diary 记录当天真的发生了什么。 它们回答的不是同一个问题。今天发生了什么，和我从这件事里想明白了什么，可以分别保留。以后回头看，也不会把一次经历写成永久的性格标签。</desc>
+<style>
+  .title{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:67px;font-weight:700;fill:#211e1d}
+  .body{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-size:43px;fill:#292625}
+  .meta,.caption{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;fill:#7d7772}
+  .meta{font-size:24px;letter-spacing:2px}.caption{font-size:23px}
+</style>
+<rect width="1080" height="1440" fill="#fdfcfb"/>
+<circle cx="91" cy="87" r="7" fill="#cb5b66"/><text x="117" y="96" class="meta">一页日常 · 笔记重新出现的方式</text>
+<line x1="88" y1="132" x2="992" y2="132" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="215" class="title">先把东西放对地方</text>
+<text x="88" y="419" class="body">我把长期内容放在 Memory 里。Notes 收</text>
+<text x="88" y="497" class="body">想法、文章和可复用的方法；Profile 留下</text>
+<text x="88" y="575" class="body">关于我目前仍成立的事实与偏好；Diary 记</text>
+<text x="88" y="653" class="body">录当天真的发生了什么。</text>
+<text x="88" y="797" class="body">它们回答的不是同一个问题。今天发生了什</text>
+<text x="88" y="875" class="body">么，和我从这件事里想明白了什么，可以分</text>
+<text x="88" y="953" class="body">别保留。以后回头看，也不会把一次经历写</text>
+<text x="88" y="1031" class="body">成永久的性格标签。</text>
+<line x1="88" y1="1331" x2="992" y2="1331" stroke="#e7e2df" stroke-width="2"/>
+<text x="88" y="1380" class="meta">一页日常</text><text x="956" y="1380" class="meta" text-anchor="end">03 / 12</text>
+</svg>
